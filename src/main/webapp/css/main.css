@@ -1,0 +1,33 @@
+/* 基本布局与主题 */
+body { font-family: Arial, Helvetica, sans-serif; background:#f5f6fa; margin:0; padding:0; height:100vh; display:flex; align-items:center; justify-content:center; }
+.card { background:#fff; padding:24px; border-radius:8px; box-shadow:0 2px 10px rgba(0,0,0,0.08); width:320px; box-sizing:border-box; }
+h2 { margin:0 0 12px 0; font-size:20px; text-align:center; color:#333; }
+
+/* 表单 */
+.form-group { margin-bottom:12px; }
+label { display:block; margin-bottom:6px; font-size:13px; color:#555; }
+input[type="text"], input[type="password"] { width:100%; padding:8px 10px; border:1px solid #dcdde1; border-radius:4px; box-sizing:border-box; }
+
+/* 布局辅助类 */
+.row-between { display:flex; align-items:center; justify-content:space-between; }
+.checkbox-label { font-size:13px; }
+
+/* 操作按钮 */
+.actions { display:flex; align-items:center; justify-content:space-between; margin-top:12px; }
+button { background:#2f80ed; color:#fff; border:none; padding:8px 14px; border-radius:4px; cursor:pointer; }
+button:hover { background:#2567d9; }
+
+/* 文字与提示 */
+.error { color:#d93025; font-size:13px; margin-bottom:10px; text-align:center; }
+.note { font-size:12px; color:#888; text-align:center; margin-top:10px; }
+
+/* 链接样式 */
+.link-muted { font-size:12px; color:#2f80ed; text-decoration:none; }
+
+/* 响应式微调 */
+@media (max-width:360px) {
+  .card { width:92%; padding:18px; }
+  button { width:100%; }
+  .actions { flex-direction:column; gap:8px; align-items:stretch; }
+}
+

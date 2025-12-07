@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping package="com.shuai.hibernate.demo.entity">
+    <class name="com.shuai.hibernate.demo.entity.User" table="`user`">
+        <id name="id" column="id">
+            <generator class="identity"/>
+        </id>
+
+        <property name="userName" column="user_name" not-null="true" length="50"/>
+        <property name="loginName" column="login_name" not-null="true" length="50" unique="true"/>
+        <property name="sex" column="sex" type="short" not-null="false"/>
+        <property name="orgId" column="org_id" not-null="true"/>
+        <property name="phone" column="phone" length="20" unique="true"/>
+        <property name="email" column="email" length="100" unique="true"/>
+        <property name="idCard" column="id_card" length="20"/>
+        <property name="birthday" column="birthday" type="date"/>
+        <property name="status" column="status" type="short"/>
+        <property name="password" column="password" not-null="true" length="255"/>
+        <property name="passwordSalt" column="password_salt" length="50"/>
+        <property name="passwordUpdateTime" column="password_update_time" type="timestamp"/>
+        <property name="createTime" column="create_time" type="timestamp"/>
+        <property name="updateTime" column="update_time" type="timestamp"/>
+        <property name="deleteTime" column="delete_time" type="timestamp"/>
+        <property name="createBy" column="create_by"/>
+        <property name="updateBy" column="update_by"/>
+        <property name="remark" column="remark" length="500"/>
+    </class>
+</hibernate-mapping>
+
